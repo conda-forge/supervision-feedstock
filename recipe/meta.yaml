@@ -1,5 +1,5 @@
 {% set name = "supervision" %}
-{% set version = "0.32.3" %}
+{% set version = "0.33.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/supervision-{{ version }}.tar.gz
-  sha256: 5f5ccae96e82820436ce7df3a9cd944230c276507c6009b6858e2b06fc88d4fe
+  sha256: 3c368250dd34343de1e85622c4c002c2f637c1fd8870be05f7f594ef9fe56ecf
 
 build:
   noarch: python
@@ -25,12 +25,12 @@ requirements:
     - setuptools
   run:
     - python >={{ python_min }}
-    - av >=14.2
+    - av >=15.1
     - defusedxml >=0.7.1
     - matplotlib-base >=3.6
     - numpy >=1.21.2
-    - pillow >=9.4
-    - pydeprecate >=0.9,<0.12
+    - pillow >=10.4
+    - pydeprecate >=0.14,<0.17
     - pyyaml >=5.3
     - requests >=2.26
     - scipy >=1.10
