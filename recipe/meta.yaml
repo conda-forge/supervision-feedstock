@@ -1,5 +1,5 @@
 {% set name = "supervision" %}
-{% set version = "0.33.4" %}
+{% set version = "0.34.1" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/supervision-{{ version }}.tar.gz
-  sha256: c0951b4e26b5e2e342745ca4bed6c5a5e9c0027c29df43644133c7b6a1754f01
+  sha256: a10484b07db9487aefe2d26bfc29b759c6440e72fbd79fa392f4dcf2e542295d
 
 build:
   noarch: python
